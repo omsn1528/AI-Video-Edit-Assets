@@ -1,0 +1,5 @@
+{
+  "name": "AI Video Edit Studio",
+  "description": "Web workspace for curated light-theme video editing assets, beat tables, and FFmpeg-powered 9:16 Shorts cutting, audio mastering, and A/V sync.",
+  "requestFramePermissions": []
+}
