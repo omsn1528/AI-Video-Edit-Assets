@@ -1,0 +1,298 @@
+Folder PATH listing
+Volume serial number is D488-BD33
+C:.
+|   tree-of-ai-editor.txt
+|   
++---output
++---raw
+\---refrence
+    |   Comment MUSIC to get the Playlist.jpg
+    |   Comment MUSIC to get the Playlist_1.jpg
+    |   Comment MUSIC to get the Playlist_2.jpg
+    |   Comment MUSIC to get the Playlist_3.jpg
+    |   Comment MUSIC to get the Playlist_4.jpg
+    |   Instagram Reels Downloader - Save Reels & Videos.mp4
+    |   Video-33680.mp4
+    |   Video-52797.mp4
+    |   Video-54568.mp4
+    |   Video-63642.mp4
+    |   Video-74800.mp4
+    |   Video-80232.mp4
+    |   Video-81222.mp4
+    |   Video-84228.mp4
+    |   
+    \---AI Video Edit - Assets
+        +---AI Video Edit - Assets
+        |   |   ._cwh_style_videos_long_prompt.txt
+        |   |   cwh_style_videos_long_prompt.txt
+        |   |   timeline_edit_prompt.txt
+        |   |   
+        |   +---Styles folder used in the video
+        |   |   |   README_FOR_AI_EDITOR.md
+        |   |   |   _design_recipes.json
+        |   |   |   
+        |   |   +---16x9_widescreen
+        |   |   |       d01_braun_swiss_orange__01_terminal_cli_lock_16x9.png
+        |   |   |       d01_braun_swiss_orange__02_thread_pipeline_ui_16x9.png
+        |   |   |       d01_braun_swiss_orange__03_latency_vernier_scale_16x9.png
+        |   |   |       d02_vercel_blueprint_cobalt__01_git_diff_refactor_16x9.png
+        |   |   |       d02_vercel_blueprint_cobalt__02_edge_architecture_graph_16x9.png
+        |   |   |       d02_vercel_blueprint_cobalt__03_request_waterfall_trace_16x9.png
+        |   |   |       d03_warm_editorial_paper__01_python_generator_essay_16x9.png
+        |   |   |       d03_warm_editorial_paper__02_llm_context_anatomy_16x9.png
+        |   |   |       d03_warm_editorial_paper__03_simplicity_scales_poster_16x9.png
+        |   |   |       d04_frosted_ice_glass__01_bento_runtime_specs_16x9.png
+        |   |   |       d04_frosted_ice_glass__02_paged_attention_matrix_16x9.png
+        |   |   |       d04_frosted_ice_glass__03_inference_comparison_bars_16x9.png
+        |   |   |       d05_neo_brutalist_zine__01_guard_clauses_split_16x9.png
+        |   |   |       d05_neo_brutalist_zine__02_big_o_complexity_grid_16x9.png
+        |   |   |       d05_neo_brutalist_zine__03_ship_fast_stamp_16x9.png
+        |   |   |       d06_cad_cyanotype_light__01_stack_vs_heap_memory_16x9.png
+        |   |   |       d06_cad_cyanotype_light__02_docker_multistage_cutaway_16x9.png
+        |   |   |       d06_cad_cyanotype_light__03_git_rebase_dag_16x9.png
+        |   |   |       d07_emerald_quant_telemetry__01_token_cost_drop_curve_16x9.png
+        |   |   |       d07_emerald_quant_telemetry__02_postgres_index_explain_16x9.png
+        |   |   |       d07_emerald_quant_telemetry__03_bundle_size_telemetry_16x9.png
+        |   |   |       d08_swiss_kinetic_limestone__01_kent_beck_poster_16x9.png
+        |   |   |       d08_swiss_kinetic_limestone__02_compiler_3col_grid_16x9.png
+        |   |   |       d08_swiss_kinetic_limestone__03_rest_vs_grpc_split_16x9.png
+        |   |   |       d09_macos_ide_indigo__01_code_dimming_spotlight_16x9.png
+        |   |   |       d09_macos_ide_indigo__02_ai_agent_tool_loop_16x9.png
+        |   |   |       d09_macos_ide_indigo__03_project_folder_tree_16x9.png
+        |   |   |       d10_tactile_3d__01_ceramic_keycap_matrix_16x9.jpg
+        |   |   |       d10_tactile_3d__02_optical_compiler_stack_16x9.jpg
+        |   |   |       d10_tactile_3d__03_braun_bento_materials_16x9.jpg
+        |   |   |       d10_tactile_3d__04_cobalt_glass_topology_16x9.jpg
+        |   |   |       d10_tactile_3d__05_emerald_vernier_caliper_16x9.jpg
+        |   |   |       d10_tactile_3d__06_cad_wireframe_core_16x9.jpg
+        |   |   |       d10_tactile_3d__07_white_gpu_worker_blades_16x9.jpg
+        |   |   |       d10_tactile_3d__08_mechanical_split_flap_200ok_16x9.jpg
+        |   |   |       d10_tactile_3d__09_swiss_memory_monoliths_16x9.jpg
+        |   |   |       d10_tactile_3d__10_white_pcb_async_bus_16x9.jpg
+        |   |   |       
+        |   |   +---9x16_vertical
+        |   |   |       ._d01_braun_swiss_orange__01_terminal_cli_lock_9x16.png
+        |   |   |       ._d01_braun_swiss_orange__02_thread_pipeline_ui_9x16.png
+        |   |   |       ._d01_braun_swiss_orange__03_latency_vernier_scale_9x16.png
+        |   |   |       ._d02_vercel_blueprint_cobalt__01_git_diff_refactor_9x16.png
+        |   |   |       ._d02_vercel_blueprint_cobalt__02_edge_architecture_graph_9x16.png
+        |   |   |       ._d02_vercel_blueprint_cobalt__03_request_waterfall_trace_9x16.png
+        |   |   |       ._d03_warm_editorial_paper__01_python_generator_essay_9x16.png
+        |   |   |       ._d03_warm_editorial_paper__02_llm_context_anatomy_9x16.png
+        |   |   |       ._d03_warm_editorial_paper__03_simplicity_scales_poster_9x16.png
+        |   |   |       ._d04_frosted_ice_glass__01_bento_runtime_specs_9x16.png
+        |   |   |       ._d04_frosted_ice_glass__02_paged_attention_matrix_9x16.png
+        |   |   |       ._d04_frosted_ice_glass__03_inference_comparison_bars_9x16.png
+        |   |   |       ._d05_neo_brutalist_zine__01_guard_clauses_split_9x16.png
+        |   |   |       ._d05_neo_brutalist_zine__02_big_o_complexity_grid_9x16.png
+        |   |   |       ._d05_neo_brutalist_zine__03_ship_fast_stamp_9x16.png
+        |   |   |       ._d06_cad_cyanotype_light__01_stack_vs_heap_memory_9x16.png
+        |   |   |       ._d06_cad_cyanotype_light__02_docker_multistage_cutaway_9x16.png
+        |   |   |       ._d06_cad_cyanotype_light__03_git_rebase_dag_9x16.png
+        |   |   |       ._d07_emerald_quant_telemetry__01_token_cost_drop_curve_9x16.png
+        |   |   |       ._d07_emerald_quant_telemetry__02_postgres_index_explain_9x16.png
+        |   |   |       ._d07_emerald_quant_telemetry__03_bundle_size_telemetry_9x16.png
+        |   |   |       ._d08_swiss_kinetic_limestone__01_kent_beck_poster_9x16.png
+        |   |   |       ._d08_swiss_kinetic_limestone__02_compiler_3col_grid_9x16.png
+        |   |   |       ._d08_swiss_kinetic_limestone__03_rest_vs_grpc_split_9x16.png
+        |   |   |       ._d09_macos_ide_indigo__01_code_dimming_spotlight_9x16.png
+        |   |   |       ._d09_macos_ide_indigo__02_ai_agent_tool_loop_9x16.png
+        |   |   |       ._d09_macos_ide_indigo__03_project_folder_tree_9x16.png
+        |   |   |       ._d10_tactile_3d__01_ceramic_keycap_matrix_9x16.jpg
+        |   |   |       ._d10_tactile_3d__02_optical_compiler_stack_9x16.jpg
+        |   |   |       ._d10_tactile_3d__03_braun_bento_materials_9x16.jpg
+        |   |   |       ._d10_tactile_3d__04_cobalt_glass_topology_9x16.jpg
+        |   |   |       ._d10_tactile_3d__05_emerald_vernier_caliper_9x16.jpg
+        |   |   |       ._d10_tactile_3d__06_cad_wireframe_core_9x16.jpg
+        |   |   |       ._d10_tactile_3d__07_white_gpu_worker_blades_9x16.jpg
+        |   |   |       ._d10_tactile_3d__08_mechanical_split_flap_200ok_9x16.jpg
+        |   |   |       ._d10_tactile_3d__09_swiss_memory_monoliths_9x16.jpg
+        |   |   |       ._d10_tactile_3d__10_white_pcb_async_bus_9x16.jpg
+        |   |   |       d01_braun_swiss_orange__01_terminal_cli_lock_9x16.png
+        |   |   |       d01_braun_swiss_orange__02_thread_pipeline_ui_9x16.png
+        |   |   |       d01_braun_swiss_orange__03_latency_vernier_scale_9x16.png
+        |   |   |       d02_vercel_blueprint_cobalt__01_git_diff_refactor_9x16.png
+        |   |   |       d02_vercel_blueprint_cobalt__02_edge_architecture_graph_9x16.png
+        |   |   |       d02_vercel_blueprint_cobalt__03_request_waterfall_trace_9x16.png
+        |   |   |       d03_warm_editorial_paper__01_python_generator_essay_9x16.png
+        |   |   |       d03_warm_editorial_paper__02_llm_context_anatomy_9x16.png
+        |   |   |       d03_warm_editorial_paper__03_simplicity_scales_poster_9x16.png
+        |   |   |       d04_frosted_ice_glass__01_bento_runtime_specs_9x16.png
+        |   |   |       d04_frosted_ice_glass__02_paged_attention_matrix_9x16.png
+        |   |   |       d04_frosted_ice_glass__03_inference_comparison_bars_9x16.png
+        |   |   |       d05_neo_brutalist_zine__01_guard_clauses_split_9x16.png
+        |   |   |       d05_neo_brutalist_zine__02_big_o_complexity_grid_9x16.png
+        |   |   |       d05_neo_brutalist_zine__03_ship_fast_stamp_9x16.png
+        |   |   |       d06_cad_cyanotype_light__01_stack_vs_heap_memory_9x16.png
+        |   |   |       d06_cad_cyanotype_light__02_docker_multistage_cutaway_9x16.png
+        |   |   |       d06_cad_cyanotype_light__03_git_rebase_dag_9x16.png
+        |   |   |       d07_emerald_quant_telemetry__01_token_cost_drop_curve_9x16.png
+        |   |   |       d07_emerald_quant_telemetry__02_postgres_index_explain_9x16.png
+        |   |   |       d07_emerald_quant_telemetry__03_bundle_size_telemetry_9x16.png
+        |   |   |       d08_swiss_kinetic_limestone__01_kent_beck_poster_9x16.png
+        |   |   |       d08_swiss_kinetic_limestone__02_compiler_3col_grid_9x16.png
+        |   |   |       d08_swiss_kinetic_limestone__03_rest_vs_grpc_split_9x16.png
+        |   |   |       d09_macos_ide_indigo__01_code_dimming_spotlight_9x16.png
+        |   |   |       d09_macos_ide_indigo__02_ai_agent_tool_loop_9x16.png
+        |   |   |       d09_macos_ide_indigo__03_project_folder_tree_9x16.png
+        |   |   |       d10_tactile_3d__01_ceramic_keycap_matrix_9x16.jpg
+        |   |   |       d10_tactile_3d__02_optical_compiler_stack_9x16.jpg
+        |   |   |       d10_tactile_3d__03_braun_bento_materials_9x16.jpg
+        |   |   |       d10_tactile_3d__04_cobalt_glass_topology_9x16.jpg
+        |   |   |       d10_tactile_3d__05_emerald_vernier_caliper_9x16.jpg
+        |   |   |       d10_tactile_3d__06_cad_wireframe_core_9x16.jpg
+        |   |   |       d10_tactile_3d__07_white_gpu_worker_blades_9x16.jpg
+        |   |   |       d10_tactile_3d__08_mechanical_split_flap_200ok_9x16.jpg
+        |   |   |       d10_tactile_3d__09_swiss_memory_monoliths_9x16.jpg
+        |   |   |       d10_tactile_3d__10_white_pcb_async_bus_9x16.jpg
+        |   |   |       
+        |   |   +---B rolls
+        |   |   |       code_typing_on_dark_monitor_closeup_horizontal_16x9.mp4
+        |   |   |       cpu_microchip_circuit_board_macro_horizontal_16x9.mp4
+        |   |   |       cybersecurity_hacker_hoodie_coding_dark_room_horizontal_16x9.mp4
+        |   |   |       datacenter_server_racks_glowing_corridor_horizontal_16x9.mp4
+        |   |   |       glowing_fiber_optic_data_network_cables_horizontal_16x9.mp4
+        |   |   |       hands_scrolling_typing_on_smartphone_closeup_horizontal_16x9.mp4
+        |   |   |       hands_typing_computer_keyboard_closeup_horizontal_16x9.mp4
+        |   |   |       high_voltage_electricity_power_grid_towers_horizontal_16x9.mp4
+        |   |   |       humanoid_ai_robot_typing_at_computer_lab_horizontal_16x9.mp4
+        |   |   |       pc_motherboard_ram_slots_hardware_slider_closeup_horizontal_16x9.mp4
+        |   |   |       planet_earth_rotating_in_space_from_orbit_horizontal_16x9.mp4
+        |   |   |       scrolling_programming_code_data_screen_horizontal_16x9.mp4
+        |   |   |       server_rack_ethernet_network_cables_blinking_leds_horizontal_16x9.mp4
+        |   |   |       software_developer_coding_multi_monitor_desk_horizontal_16x9.mp4
+        |   |   |       stock_market_candlestick_trading_chart_screen_horizontal_16x9.mp4
+        |   |   |       stressed_frustrated_developer_at_laptop_desk_horizontal_16x9.mp4
+        |   |   |       tech_team_collaborating_in_modern_startup_office_horizontal_16x9.mp4
+        |   |   |       us_hundred_dollar_cash_bills_falling_closeup_horizontal_16x9.mp4
+        |   |   |       
+        |   |   +---motion_examples_mp4
+        |   |   |       ._m01_braun_swiss_orange__odometer_caliper_16x9.mp4
+        |   |   |       ._m01_braun_swiss_orange__odometer_caliper_9x16.mp4
+        |   |   |       ._m02_vercel_blueprint__code_refactor_spotlight_16x9.mp4
+        |   |   |       ._m02_vercel_blueprint__code_refactor_spotlight_9x16.mp4
+        |   |   |       ._m03_frosted_ice_glass__system_packet_flow_16x9.mp4
+        |   |   |       ._m03_frosted_ice_glass__system_packet_flow_9x16.mp4
+        |   |   |       ._m04_neo_brutalist_zine__benchmark_race_16x9.mp4
+        |   |   |       ._m04_neo_brutalist_zine__benchmark_race_9x16.mp4
+        |   |   |       ._m05_warm_editorial_paper__attention_matrix_16x9.mp4
+        |   |   |       ._m05_warm_editorial_paper__attention_matrix_9x16.mp4
+        |   |   |       ._m06_swiss_kinetic_limestone__systems_hook_16x9.mp4
+        |   |   |       ._m06_swiss_kinetic_limestone__systems_hook_9x16.mp4
+        |   |   |       m01_braun_swiss_orange__odometer_caliper_16x9.mp4
+        |   |   |       m01_braun_swiss_orange__odometer_caliper_9x16.mp4
+        |   |   |       m02_vercel_blueprint__code_refactor_spotlight_16x9.mp4
+        |   |   |       m02_vercel_blueprint__code_refactor_spotlight_9x16.mp4
+        |   |   |       m03_frosted_ice_glass__system_packet_flow_16x9.mp4
+        |   |   |       m03_frosted_ice_glass__system_packet_flow_9x16.mp4
+        |   |   |       m04_neo_brutalist_zine__benchmark_race_16x9.mp4
+        |   |   |       m04_neo_brutalist_zine__benchmark_race_9x16.mp4
+        |   |   |       m05_warm_editorial_paper__attention_matrix_16x9.mp4
+        |   |   |       m05_warm_editorial_paper__attention_matrix_9x16.mp4
+        |   |   |       m06_swiss_kinetic_limestone__systems_hook_16x9.mp4
+        |   |   |       m06_swiss_kinetic_limestone__systems_hook_9x16.mp4
+        |   |   |       
+        |   |   \---sound_effects
+        |   |           c01_transitions__01_silk_air_whoosh_fast.wav
+        |   |           c01_transitions__02_warm_paper_glide.wav
+        |   |           c01_transitions__03_frosted_glass_shimmer_swipe.wav
+        |   |           c01_transitions__04_clean_whip_cut.wav
+        |   |           c02_tactile_clicks__01_ceramic_keycap_thock.wav
+        |   |           c02_tactile_clicks__02_braun_rotary_detent.wav
+        |   |           c02_tactile_clicks__03_split_flap_double_clack.wav
+        |   |           c02_tactile_clicks__04_camera_shutter_snap.wav
+        |   |           c03_ui_pops__01_soft_wooden_pop.wav
+        |   |           c03_ui_pops__02_water_droplet_blip.wav
+        |   |           c03_ui_pops__03_double_bubble_stagger.wav
+        |   |           c03_ui_pops__04_brutalist_sticker_stamp.wav
+        |   |           c04_data_ticks__01_precision_odometer_roll.wav
+        |   |           c04_data_ticks__02_velvet_chart_riser_ticks.wav
+        |   |           c04_data_ticks__03_code_spotlight_glide.wav
+        |   |           c04_data_ticks__04_terminal_burst_type.wav
+        |   |           c05_payoff_chimes__01_warm_glass_fifth.wav
+        |   |           c05_payoff_chimes__02_teenage_eng_synth_confirm.wav
+        |   |           c05_payoff_chimes__03_emerald_success_spark.wav
+        |   |           c05_payoff_chimes__04_minimal_bell_ping.wav
+        |   |           c06_subtle_impacts__01_clean_keynote_sub_hit.wav
+        |   |           c06_subtle_impacts__02_airy_harmonic_riser.wav
+        |   |           c06_subtle_impacts__03_soft_analog_error_buzz.wav
+        |   |           c06_subtle_impacts__04_warm_editorial_chord_swell.wav
+        |   |           
+        |   \---vps_folder
+        |       |   agy_prompt.txt
+        |       |   cut_shorts.py
+        |       |   make_demo_video.sh
+        |       |   README.md
+        |       |   run_job.sh
+        |       |   setup.sh
+        |       |   
+        |       +---incoming
+        |       |       .gitkeep
+        |       |       
+        |       +---logs
+        |       |       .gitkeep
+        |       |       
+        |       +---processed
+        |       |       .gitkeep
+        |       |       
+        |       \---shorts
+        |               .gitkeep
+        |               
+        \---__MACOSX
+            \---AI Video Edit - Assets
+                |   ._cwh_style_videos_long_prompt.txt
+                |   
+                \---Styles folder used in the video
+                    +---9x16_vertical
+                    |       ._d01_braun_swiss_orange__01_terminal_cli_lock_9x16.png
+                    |       ._d01_braun_swiss_orange__02_thread_pipeline_ui_9x16.png
+                    |       ._d01_braun_swiss_orange__03_latency_vernier_scale_9x16.png
+                    |       ._d02_vercel_blueprint_cobalt__01_git_diff_refactor_9x16.png
+                    |       ._d02_vercel_blueprint_cobalt__02_edge_architecture_graph_9x16.png
+                    |       ._d02_vercel_blueprint_cobalt__03_request_waterfall_trace_9x16.png
+                    |       ._d03_warm_editorial_paper__01_python_generator_essay_9x16.png
+                    |       ._d03_warm_editorial_paper__02_llm_context_anatomy_9x16.png
+                    |       ._d03_warm_editorial_paper__03_simplicity_scales_poster_9x16.png
+                    |       ._d04_frosted_ice_glass__01_bento_runtime_specs_9x16.png
+                    |       ._d04_frosted_ice_glass__02_paged_attention_matrix_9x16.png
+                    |       ._d04_frosted_ice_glass__03_inference_comparison_bars_9x16.png
+                    |       ._d05_neo_brutalist_zine__01_guard_clauses_split_9x16.png
+                    |       ._d05_neo_brutalist_zine__02_big_o_complexity_grid_9x16.png
+                    |       ._d05_neo_brutalist_zine__03_ship_fast_stamp_9x16.png
+                    |       ._d06_cad_cyanotype_light__01_stack_vs_heap_memory_9x16.png
+                    |       ._d06_cad_cyanotype_light__02_docker_multistage_cutaway_9x16.png
+                    |       ._d06_cad_cyanotype_light__03_git_rebase_dag_9x16.png
+                    |       ._d07_emerald_quant_telemetry__01_token_cost_drop_curve_9x16.png
+                    |       ._d07_emerald_quant_telemetry__02_postgres_index_explain_9x16.png
+                    |       ._d07_emerald_quant_telemetry__03_bundle_size_telemetry_9x16.png
+                    |       ._d08_swiss_kinetic_limestone__01_kent_beck_poster_9x16.png
+                    |       ._d08_swiss_kinetic_limestone__02_compiler_3col_grid_9x16.png
+                    |       ._d08_swiss_kinetic_limestone__03_rest_vs_grpc_split_9x16.png
+                    |       ._d09_macos_ide_indigo__01_code_dimming_spotlight_9x16.png
+                    |       ._d09_macos_ide_indigo__02_ai_agent_tool_loop_9x16.png
+                    |       ._d09_macos_ide_indigo__03_project_folder_tree_9x16.png
+                    |       ._d10_tactile_3d__01_ceramic_keycap_matrix_9x16.jpg
+                    |       ._d10_tactile_3d__02_optical_compiler_stack_9x16.jpg
+                    |       ._d10_tactile_3d__03_braun_bento_materials_9x16.jpg
+                    |       ._d10_tactile_3d__04_cobalt_glass_topology_9x16.jpg
+                    |       ._d10_tactile_3d__05_emerald_vernier_caliper_9x16.jpg
+                    |       ._d10_tactile_3d__06_cad_wireframe_core_9x16.jpg
+                    |       ._d10_tactile_3d__07_white_gpu_worker_blades_9x16.jpg
+                    |       ._d10_tactile_3d__08_mechanical_split_flap_200ok_9x16.jpg
+                    |       ._d10_tactile_3d__09_swiss_memory_monoliths_9x16.jpg
+                    |       ._d10_tactile_3d__10_white_pcb_async_bus_9x16.jpg
+                    |       
+                    \---motion_examples_mp4
+                            ._m01_braun_swiss_orange__odometer_caliper_16x9.mp4
+                            ._m01_braun_swiss_orange__odometer_caliper_9x16.mp4
+                            ._m02_vercel_blueprint__code_refactor_spotlight_16x9.mp4
+                            ._m02_vercel_blueprint__code_refactor_spotlight_9x16.mp4
+                            ._m03_frosted_ice_glass__system_packet_flow_16x9.mp4
+                            ._m03_frosted_ice_glass__system_packet_flow_9x16.mp4
+                            ._m04_neo_brutalist_zine__benchmark_race_16x9.mp4
+                            ._m04_neo_brutalist_zine__benchmark_race_9x16.mp4
+                            ._m05_warm_editorial_paper__attention_matrix_16x9.mp4
+                            ._m05_warm_editorial_paper__attention_matrix_9x16.mp4
+                            ._m06_swiss_kinetic_limestone__systems_hook_16x9.mp4
+                            ._m06_swiss_kinetic_limestone__systems_hook_9x16.mp4
+                            
